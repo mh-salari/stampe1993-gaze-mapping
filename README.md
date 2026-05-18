@@ -3,6 +3,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/stampe1993-gaze-mapping)](https://pypi.org/project/stampe1993-gaze-mapping/)
 [![Downloads](https://static.pepy.tech/badge/stampe1993-gaze-mapping)](https://pepy.tech/project/stampe1993-gaze-mapping)
 [![License](https://img.shields.io/pypi/l/stampe1993-gaze-mapping)](https://github.com/mh-salari/stampe1993-gaze-mapping/blob/main/LICENSE)
+[![DOI](https://zenodo.org/badge/1242913399.svg)](https://doi.org/10.5281/zenodo.20277357)
 
 Per-eye Stampe (1993) gaze-mapping polynomial in Python, generalised to arbitrary degree.
 

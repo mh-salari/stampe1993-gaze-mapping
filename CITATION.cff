@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Stampe (1993) gaze-mapping polynomial"
+authors:
+  - family-names: Salari
+    given-names: Mohammadhossein
+    email: mohammadhossein.salari@gmail.com
+    orcid: "https://orcid.org/0009-0009-6627-960X"
+repository-code: "https://github.com/mh-salari/stampe1993-gaze-mapping"
+license: MIT
+doi: "10.5281/zenodo.20277357"
